@@ -14,7 +14,7 @@
         </header>
 
         <main id="content">
-            <a class="terug-link" href="index.html#producten">&larr; Terug naar alle Gianni's</a>
+            <a class="terug-link" href="index.php#producten">&larr; Terug naar alle Gianni's</a>
             <p id="product-fout" class="product-fout" hidden>Dit product kon niet worden gevonden.</p>
             <article id="product-detail" class="product-detail" hidden>
                 <img id="product-afbeelding" src="" alt="">
