@@ -14,10 +14,12 @@
 
 .hoofdmenu {
     display: flex;
+    flex-direction: row;
     justify-content: center;
     align-items: center;
     gap: 10px;
     flex-wrap: nowrap;
+    white-space: nowrap;
 }
 
 .menu-knop,
@@ -38,6 +40,8 @@
 
 .menu-dropdown {
     position: relative;
+    display: block;
+    flex: 0 0 auto;
 }
 
 .menu-dropdown summary {
