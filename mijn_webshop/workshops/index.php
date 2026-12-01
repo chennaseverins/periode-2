@@ -93,6 +93,7 @@
         </main>
 
         <footer id="footer">
+            <div id="footer">&copy; <?php echo date("Y"); ?> GianniSpotKabloey</div>
             <p>&copy; 2026 GianniSpotKabloey. Alle rechten voorbehouden.</p>
         </footer>
     </div>

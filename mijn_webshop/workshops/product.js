@@ -33,7 +33,7 @@ const producten = {
         naam: "Jar gianni",
         prijs: "€17.49",
         afbeelding: "workshop 3/fotos/jar janni.png",
-        beschrijving: "Deze Jar gianni valt op met een unieke, potachtige uitstraling en een verrassend karakter."
+        beschrijving: "Deze Jar gianni valt op met een unieke, potachtige uitstraling en een verrassend karakter.Samen met de mark die jant hebben we een unieke Gianni gecreëerd die de aandacht trekt en een glimlach op je gezicht tovert of je nu een fan bent van Gianni of gewoon op zoek bent naar iets bijzonders."
     }
 };
 
