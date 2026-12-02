@@ -90,14 +90,14 @@
 }
 
 .gianni-gallery {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
     gap: 20px;
-    align-items: flex-start;
 }
 
 .gianni-item {
-    width: 180px;
+    width: 100%;
+    height: 100%;
     border: 1px solid #ccc;
     background: #f9f1ff;
     padding: 10px;
