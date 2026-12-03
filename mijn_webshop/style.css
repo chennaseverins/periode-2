@@ -86,13 +86,37 @@
 #content {
     background-color: #e1bbfc;
     min-height: 400px;
-    padding: 20px;/* padding: 20px; */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#content > h2,
+#content > .intro,
+#content > #producten,
+#content > #over-ons,
+#content > #contact,
+#content > .melding,
+#content > .foutmelding {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#content > h2,
+#content > .intro,
+#content > #over-ons,
+#content > #contact,
+#content > .melding,
+#content > .foutmelding {
+    text-align: center;
 }
 
 .gianni-gallery {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
     gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
 }
 
 .gianni-item {
@@ -199,6 +223,8 @@
     background-color: #614168;
     min-height: 100px;
     padding: 1rem;
+    text-align: center;
+    box-sizing: border-box;
 }
 
 body{
@@ -208,9 +234,10 @@ body{
 }
 
 #container{
-    width: auto;
-    margin: 0 auto;/* centers the container */
-
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
 }
 
 .product {
@@ -226,4 +253,187 @@ body{
     font-weight: bold;
     font-size: 20px;
     color: #000000;
+}
+
+.bestel-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 24px;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+.bestel-producten,
+.bestel-samenvatting {
+    background: #f9f1ff;
+    border: 1px solid #ccc;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.bestel-regel {
+    display: grid;
+    grid-template-columns: 70px minmax(0, 1fr) 90px 80px;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd0e5;
+}
+
+.bestel-regel img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+}
+
+.bestel-regel h3 {
+    margin: 0 0 5px;
+}
+
+.bestel-samenvatting {
+    align-self: start;
+}
+
+.bestel-samenvatting p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.bestel-samenvatting .totaal {
+    font-size: 20px;
+    font-weight: bold;
+    border-top: 1px solid #614168;
+    padding-top: 12px;
+}
+
+.checkout-vorm {
+    display: grid;
+    gap: 12px;
+}
+
+.checkout-vorm label {
+    font-weight: bold;
+}
+
+.checkout-vorm input,
+.checkout-vorm select,
+.bestel-snel-form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #614168;
+    border-radius: 4px;
+}
+
+.primaire-knop,
+.verwijder-knop {
+    border: 0;
+    border-radius: 5px;
+    padding: 11px 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.primaire-knop {
+    background: #614168;
+    color: white;
+}
+
+.primaire-knop:hover,
+.primaire-knop:focus {
+    background: #44204f;
+}
+
+.verwijder-knop {
+    background: transparent;
+    color: #44204f;
+    text-decoration: underline;
+}
+
+.bestel-snel-form {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 10px;
+    align-items: end;
+    max-width: 330px;
+    margin-top: 18px;
+}
+
+.bestel-snel-form label {
+    grid-column: 1;
+}
+
+.bestel-snel-form input {
+    grid-column: 1;
+}
+
+.bestel-snel-form .primaire-knop {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+}
+
+.melding {
+    background: #d7f3d7;
+    border: 1px solid #78a878;
+    padding: 12px;
+}
+
+.foutmelding {
+    background: #ffe1e1;
+    border: 1px solid #b66;
+    padding: 12px;
+}
+
+.bedankt-pagina {
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 40px 25px;
+    text-align: center;
+    background: #f9f1ff;
+    border: 1px solid #ccc;
+}
+
+.bedankt-mark {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 18px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #614168;
+    color: white;
+    font-size: 42px;
+}
+
+.bedankt-totaal {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.bedankt-knop {
+    display: inline-block;
+    margin-top: 12px;
+    text-decoration: none;
+}
+
+@media (max-width: 800px) {
+    .bestel-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .bestel-regel {
+        grid-template-columns: 60px minmax(0, 1fr) 70px;
+    }
+
+    .bestel-regel img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .verwijder-knop {
+        grid-column: 2;
+        justify-self: start;
+        padding-left: 0;
+    }
 }

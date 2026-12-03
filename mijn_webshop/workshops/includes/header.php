@@ -12,6 +12,7 @@
             <h1 id="top">GianniSpotKabloey</h1>
             <nav class="hoofdmenu" aria-label="Hoofdnavigatie">
                 <a class="menu-knop" href="index.php">Home</a>
+                <a class="menu-knop" href="bestellen.php">Bestellen</a>
                 <details class="menu-dropdown">
                     <summary class="menu-knop">Menu</summary>
                     <div class="menu-lijst">
